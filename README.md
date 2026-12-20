@@ -1,7 +1,10 @@
 # CostLens
 
-> **Catch silent inventory losses before your next restock.**  
+> **Stop shop owners from losing cash on paper profits.**  
 > Built fresh for **Zura Hack: Beta Edition** (Track 02: Fintech & Payments).
+>
+> - **Live App:** https://costlens-eta.vercel.app/
+> - **Demo Video:** https://x.com/Zanny_Q/status/2134533501735039107
 
 ## The Problem
 Under rapid inflation and supplier price shifts, retail SMEs see "paper profits" on historical cost while silently eroding working capital—selling items at a nominal markup only to discover the cash collected cannot buy back the same carton at today's wholesale invoice price.
